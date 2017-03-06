@@ -4,9 +4,6 @@
 
 * [1. Preparation](#1-preparation)
 * [2. Starting your development environment](#2-starting-your-development-environment)
-* [3. First Steps](#1-first-steps)
-* [1. First Steps](#1-first-steps)
-
 
 ## 1. Preparation
 This guide will assume you completed the [Clojure & Atom Setup Guide](https://	lemmings.io/clojure-and-atom-editor-setup-40f8f09237b4)
@@ -102,3 +99,5 @@ Your **ngrok URL** looks similar to this `https://431e1705.ngrok.io` .
 
 ### Setting up your webhook
 Follow the official [Facebook Guide](https://developers.facebook.com/docs/messenger-platform/guides/setup) to set up your Facebook page and app. It can be useful to create your own testing page & app which you can then reuse for future development of your own bots - before you publish them with their own proper Facebook Page.
+
+After you have created your app, you'll 
