@@ -1,10 +1,5 @@
 # Clojure Bot Startup Guide
 
-### Table of Contens
-
-* [1. Preparation](#1-preparation)
-* [2. Starting your development environment](#2-starting-your-development-environment)
-
 ## Summary
 To develop a clojure bot, you'll need:
 
@@ -12,6 +7,13 @@ To develop a clojure bot, you'll need:
 * A terminal running the `lein ring server-headless` command within your **vagrant virtual machine** and your **project directory**
 * A terminal running the `ngrok http 3000` command within your **vagrant virtual machine**.
 * A Facebook App with its webhook set to your **webhook URL**
+
+
+### Table of Contens
+
+* [1. Preparation](#1-preparation)
+* [2. Starting your development environment](#2-starting-your-development-environment)
+
 
 ## 1. Preparation
 
