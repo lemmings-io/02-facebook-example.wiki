@@ -7,7 +7,7 @@
 
 ## 1. Preparation
 
-#### Clojure & Vagrant
+### Clojure & Vagrant
 This guide will assume you completed the [Clojure & Atom Setup Guide](https://	lemmings.io/clojure-and-atom-editor-setup-40f8f09237b4)
 
 You should also have downloaded the files from [Clojure Vagrant Setup](https://github.com/lemmings-io/clojure) somewhere onto your computer, e.g.:
@@ -44,7 +44,7 @@ To be able to run the **ngrok** command, you have to run
 from within your **vagrant directory** once (if you've previously developed a bot on your computer, you can probably skip this step)
 
 
-#### Facebook
+### Facebook
 You'll need your own [Facebook Page](https://www.facebook.com/pages/create/) & [App](https://developers.facebook.com/quickstarts/?platform=web) to set up your webhook. 
 
 **Note:** It can be useful to create your own testing page & app which you can then reuse for future development of your own bots - before you publish them with their own proper Facebook Page.
@@ -52,7 +52,7 @@ You'll need your own [Facebook Page](https://www.facebook.com/pages/create/) & [
 This guide will assume you have already created your Facebook Page, your Facebook App and you already have created a **profiles.clj** file inside your **project directory** containing the **page access token** and **verify-token**
 
 
-### 2. Starting your development environment
+## 2. Starting your development environment
 
 To develop a bot we need:
 
@@ -66,7 +66,7 @@ To develop a bot we need:
 
 The **clojure server** and **ngrok** each require a seperate terminal session within your virtual machine. Repeat **Starting a terminal** twice and then proceed to **Starting up the server**.
 
-#### Starting a terminal
+### Starting a terminal
 1. Start a terminal and change into your **vagrant directory** via the `cd` command.
 	
 	> macOS / Linux: 
@@ -92,7 +92,7 @@ The **clojure server** and **ngrok** each require a seperate terminal session wi
 	
 --- 
 
-#### Starting up the server
+### Starting up the server
 At this point should have two open terminals at your hands. We can now proceed with starting our **clojure server**.
 
 Choose one terminal. As you are already inside the **project directory**, you only need to enter the remaining path:
@@ -110,7 +110,7 @@ The **clojure server** is now running and will continue to do so until you inter
 
 **Note:** This terminal will show useful informations and errors. If something doesn't work as expected, take a look here and see if you can find out what's wrong with your code. Your server might also crash completely - in this case you'll have to **restart** it via the `lein ring server-headless` command.
 
-#### Starting up ngrok
+### Starting up ngrok
 
 Our server should now be running, but it's not reachable from outside our network. We need **ngrok** to get a **temporary** URL so we can then tell Facebook where to find our **server**
 
@@ -127,11 +127,12 @@ Your **ngrok URL** looks similar to this `https://431e1705.ngrok.io` .
 
 ---
 
-### Nearly done!
+## Nearly done!
 
 You can now go to your [Facebook Developer Dashboard](https://developers.facebook.com/apps) and set up your webhook!
 
-### Troubleshooting
+
+## Troubleshooting
 
 ##### Im not using Vagrant, what changes for me?!
 
