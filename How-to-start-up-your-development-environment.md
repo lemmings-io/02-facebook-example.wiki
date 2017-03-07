@@ -5,6 +5,14 @@
 * [1. Preparation](#1-preparation)
 * [2. Starting your development environment](#2-starting-your-development-environment)
 
+## Summary
+To develop a clojure bot, you'll need:
+
+* A working vagrant setup
+* A terminal running the `lein ring server-headless` command within your **vagrant virtual machine** and your **project directory**
+* A terminal running the `ngrok http 3000` command within your **vagrant virtual machine**.
+* A Facebook App with its webhook set to your **webhook URL**
+
 ## 1. Preparation
 
 ### Clojure & Vagrant
@@ -122,8 +130,7 @@ Your **ngrok URL** looks similar to this `https://431e1705.ngrok.io` .
 
 **Remember:** You'll need to append `/webhook` to your url when setting up the Facebook webhook. So your Webhook URL looks like this: `https://431e1705.ngrok.io/webhook`
 
-
-**Note:** After you have started **ngrok** and copied your **ngrok URL**, this terminal needs to remain open during development! The **temporary** URL is only valid while this **ngrok instance** is running and your computer is connected to the internet.
+**Note:** Whenever you start a **new ngrok instance** you'll get a **new URL** and therefore will need to set up the Facebook Webhook again!
 
 ---
 
