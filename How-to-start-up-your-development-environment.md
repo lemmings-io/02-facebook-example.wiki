@@ -160,7 +160,7 @@ Your clojure code you are trying to run likely has some errors in it. Try to rea
 Check out the HTTP Status Code first to see why it fails:
 ![Webhook error message](http://i.imgur.com/XmLQP1I.jpg)
 
-* 404: Your **webhook URL** might be wrong. Please check to your **ngrok** terminal to see if the **ngrok URL** matches and you appended `/webhook`.
+* 404: Your **webhook URL** might be wrong. Please check your **ngrok** terminal to see if the **ngrok URL** matches and you also appended `/webhook`.
 * 403: The **Verify Token** might not match the token you entered into your **profiles.clj**. Please doublecheck and **remember:** After you've made changes to **profiles.clj** you'll have to restart your **clojure server** via the `lein ring server-headless` command.
 
 ----
