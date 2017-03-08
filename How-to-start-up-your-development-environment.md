@@ -126,7 +126,7 @@ Our server should now be running, but it's not reachable from outside our networ
 
 Change to the other terminal. where you are already inside your **project directory**. Now run `ngrok http 3000` to start up your **ngrok instance**. Your terminal window should now look like this:
 
-![Running ngrok instance](http://i.imgur.com/Hjrponu.jpg)
+![Running ngrok instance](http://i.imgur.com/TTzWv9m.jpg)
 
 Your **ngrok URL** looks similar to this `https://431e1705.ngrok.io` .
 
