@@ -151,7 +151,7 @@ You'll probably need to run `vagrant provision` inside your **vagrant directory*
 
 ### The `lein ring server-headless` command fails with some long error message - what does it mean?
 
-Your clojure code you are trying to run likely has some errors in it. Try to read to read the error message and see if you can find the error. If you are struggling, you can always start a new project by cloning the [Facebook Example Project](https://github.com/lemmings-io/02-facebook-example) into your projects directory again.
+Your clojure code you are trying to run likely has some errors in it. Try to read the error message and see if you can find the error. If you are struggling, you can always start a new project by cloning the [Facebook Example Project](https://github.com/lemmings-io/02-facebook-example) into your projects directory again.
 
 ----
 
