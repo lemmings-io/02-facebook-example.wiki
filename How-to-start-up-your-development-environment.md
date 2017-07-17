@@ -4,7 +4,7 @@
 To develop a clojure bot, you'll need:
 
 * A working vagrant setup
-* A terminal running the `lein ring server-headless` command within your **vagrant virtual machine** and your **project directory**
+* A terminal running the `lein ring server` command within your **vagrant virtual machine** and your **project directory**
 * A terminal running the `ngrok http 3000` command within your **vagrant virtual machine**.
 * A Facebook App with its webhook set to your **webhook URL**
 
